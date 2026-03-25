@@ -1,0 +1,22 @@
+.country {
+  border: 1px dotted;
+  padding: .5rem;
+  border-radius: .5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.country img {
+  width: 100px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.country-visited {
+    border: 1px dotted greenyellow;
+}
